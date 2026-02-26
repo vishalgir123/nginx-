@@ -1,0 +1,84 @@
+🌐 What Does Nginx Do?
+
+When you open a website like:
+
+www.example.com
+
+The browser sends a request to a server.
+
+Nginx:
+
+Receives the request
+
+Processes it
+
+Sends back website files (HTML, CSS, images, etc.)
+
+🚀 Main Uses of Nginx
+1️⃣ Web Server
+
+Serves static files (HTML, CSS, JS, images).
+
+2️⃣ Reverse Proxy
+
+Forwards requests to backend applications (Node.js, Python, Java, etc.).
+
+3️⃣ Load Balancer
+
+Distributes traffic across multiple servers.
+
+4️⃣ API Gateway
+
+Manages and routes API requests.
+
+🧠 Why Is Nginx Popular?
+
+Very fast ⚡
+
+Handles thousands of connections
+
+Lightweight
+
+Used in production environments
+
+Big platforms use Nginx in their infrastructure.
+
+🏗 How Nginx Works (Simple Flow)
+User Browser → Nginx → Application Server → Database
+
+Nginx acts like a middle manager.
+
+📂 Nginx in Linux
+
+In Linux systems, config file is usually:
+
+/etc/nginx/nginx.conf
+
+Common commands:
+
+sudo systemctl start nginx
+sudo systemctl stop nginx
+sudo systemctl restart nginx
+
+Check syntax:
+
+sudo nginx -t
+🧪 Example: Simple Website with Nginx
+
+If you place an index.html file inside:
+
+/var/www/html/
+
+Nginx can serve that website on port 80.
+
+🧠 Real-Life Example
+
+Think of Nginx like:
+
+🏢 A receptionist in an office.
+
+Visitors (users) come
+
+Receptionist (Nginx) directs them to the right department (backend server)
+
+Returns response
