@@ -1,0 +1,87 @@
+🔹 1. Start Nginx
+sudo systemctl start nginx
+
+Punjabi:
+NGINX ਸਰਵਰ ਨੂੰ ਚਾਲੂ ਕਰਨ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।
+
+🔹 2. Stop Nginx
+sudo systemctl stop nginx
+
+Punjabi:
+NGINX ਸਰਵਰ ਨੂੰ ਬੰਦ ਕਰਨ ਲਈ।
+
+🔹 3. Restart Nginx
+sudo systemctl restart nginx
+
+Punjabi:
+NGINX ਨੂੰ ਰੀਸਟਾਰਟ ਕਰਨ ਲਈ।
+
+🔹 4. Reload Nginx (No downtime)
+sudo systemctl reload nginx
+
+Punjabi:
+ਕੰਫਿਗਰੇਸ਼ਨ ਬਦਲਣ ਤੋਂ ਬਾਅਦ ਬਿਨਾਂ ਬੰਦ ਕੀਤੇ ਰੀਲੋਡ ਕਰਨ ਲਈ।
+
+🔹 5. Check Nginx Status
+sudo systemctl status nginx
+
+Punjabi:
+NGINX ਚੱਲ ਰਿਹਾ ਹੈ ਜਾਂ ਨਹੀਂ ਚੈੱਕ ਕਰਨ ਲਈ।
+
+🔹 6. Test Nginx Configuration
+sudo nginx -t
+
+Punjabi:
+ਕੰਫਿਗਰੇਸ਼ਨ ਫਾਈਲ ਵਿੱਚ ਗਲਤੀ ਚੈੱਕ ਕਰਨ ਲਈ।
+
+🔹 7. Check Nginx Version
+nginx -v
+
+Punjabi:
+NGINX ਦਾ ਵਰਜਨ ਦੇਖਣ ਲਈ।
+
+🔹 8. View Nginx Logs
+sudo tail -f /var/log/nginx/access.log
+sudo tail -f /var/log/nginx/error.log
+
+Punjabi:
+ਲਾਗਸ ਦੇਖਣ ਲਈ (ਕੌਣ ਵੈਬਸਾਈਟ ਐਕਸੈੱਸ ਕਰ ਰਿਹਾ ਹੈ / ਐਰਰ)।
+
+🔹 9. Start Nginx (Manual)
+sudo nginx
+
+Punjabi:
+NGINX ਨੂੰ ਮੈਨੁਅਲੀ ਚਾਲੂ ਕਰਨ ਲਈ।
+
+🔹 10. Stop Nginx (Manual)
+sudo nginx -s stop
+
+Punjabi:
+NGINX ਨੂੰ ਮੈਨੁਅਲੀ ਬੰਦ ਕਰਨ ਲਈ।
+
+🧠 Bonus (Docker Command)
+
+Run Nginx container:
+
+docker run -d -p 80:80 nginx
+✅ Short Interview Answer
+
+Important Nginx commands:
+
+start → systemctl start nginx
+
+stop → systemctl stop nginx
+
+restart → systemctl restart nginx
+
+reload → systemctl reload nginx
+
+test config → nginx -t
+
+If you want, I can also give:
+
+Nginx configuration file (nginx.conf explanation)
+
+Reverse proxy setup (very important for DevOps)
+
+Nginx + Docker real project 🚀
