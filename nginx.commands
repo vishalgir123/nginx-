@@ -1,0 +1,82 @@
+mkdir my-nginx
+cd my-nginx
+✅ Step 2 — Create HTML file
+
+Create index.html:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Nginx Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Hello Vishal 🚀</h1>
+    <p>This page is running on Nginx using Docker</p>
+</body>
+</html>
+✅ Step 3 — Create CSS file
+
+Create style.css:
+
+body {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+h1 {
+    color: orange;
+    margin-top: 100px;
+}
+
+p {
+    font-size: 20px;
+}
+✅ Step 4 — Run NGINX container
+
+Run this command inside the same folder:
+
+docker run -d -p 8080:80 \
+-v $(pwd):/usr/share/nginx/html \
+nginx
+✅ Step 5 — Open in browser
+
+Open:
+
+http://localhost:8080
+
+👉 You will see your styled webpage (CSS applied) 🎨
+
+🧠 How it works
+Your Folder → Mounted into container → Nginx serves HTML + CSS → Browser
+❌ If not working
+
+Check:
+
+docker ps
+
+If port issue:
+
+docker run -d -p 3000:80 -v $(pwd):/usr/share/nginx/html nginx
+
+Then open:
+
+http://localhost:3000
+
+✅ Short Interview Answer:
+
+Use volume mount:
+
+docker run -d -p 8080:80 -v $(pwd):/usr/share/nginx/html nginx
+
+If you want, I can also show:
+
+🔥 Animated CSS page
+
+🎯 Login page with HTML + CSS
+
+📦 Dockerfile for Nginx project
+
+Just tell me 👍
